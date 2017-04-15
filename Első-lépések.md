@@ -1,4 +1,4 @@
-Copter-ünk fedélzeti mikroprocesszoraként egy STM gyártmányú ARM mikrokontrollert használunk. Ennek programozásához az OpenSTM32 Eclipse alapú fejlesztőkörnyezetre van szükségünk. A következőkben ennek a rendszernek a telepítését mutatjuk be. Az ARM alapú mikrokontrollerek egyre inkább szorítják ki a 8 bit-es kontrollereket a piacról, így a későbbiekben is hasznos tudást szerezhettek ezáltal.
+Copter-ünkön fedélzeti mikroprocesszorként egy STM gyártmányú ARM mikrokontrollert használunk. Ennek programozásához az OpenSTM32 Eclipse alapú fejlesztőkörnyezetre van szükségünk. A következőkben ennek a rendszernek a telepítését mutatjuk be. Az ARM alapú mikrokontrollerek egyre inkább szorítják ki a 8 bit-es kontrollereket a piacról, így a későbbiekben is hasznos tudást szerezhettek ezáltal.
 
 Telepítő letöltési linkje (regisztráció után elérhető [itt](http://www.openstm32.org/Downloading+the+System+Workbench+for+STM32+installer?structure=Documentation)): [32-bit](http://www.ac6-tools.com/downloads/SW4STM32/install_sw4stm32_win_32bits-latest.exe) / [64-bit](http://www.ac6-tools.com/downloads/SW4STM32/install_sw4stm32_win_64bits-latest.exe)
 

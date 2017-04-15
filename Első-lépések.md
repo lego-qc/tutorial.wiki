@@ -1,10 +1,14 @@
+Copter-ünk fedélzeti mikroprocesszoraként egy STM gyártmányú ARM mikrokontrollert használunk. Ennek programozásához az OpenSTM32 Eclipse alapú fejlesztőkörnyezetre van szükségünk. A következőkben ennek a rendszernek a telepítését mutatjuk be. Az ARM alapú mikrokontrollerek egyre inkább szorítják ki a 8 bit-es kontrollereket a piacról, így a későbbiekben is hasznos tudást szerezhettek ezáltal.
+
 Telepítő letöltési linkje (regisztráció után elérhető [itt](http://www.openstm32.org/Downloading+the+System+Workbench+for+STM32+installer?structure=Documentation)): [32-bit](http://www.ac6-tools.com/downloads/SW4STM32/install_sw4stm32_win_32bits-latest.exe) / [64-bit](http://www.ac6-tools.com/downloads/SW4STM32/install_sw4stm32_win_64bits-latest.exe)
 
 1. Telepítő elindítása (telepítés helyének elérési útjában nem szerepelhet szóköz)
 2. Telepítendő komponenseknél ha még nincs kiválasztva válasszuk ki az ST-Link-et is
-3. Majd indítsuk el a telepítést, miután végzett indítsuk el a programot. Válasszuk ki a workspace mappát, ide fogja rakni a projekteket. Első indításnál automatikusan telepíti az ARM toolchain-t.
+3. Majd indítsuk el a telepítést, miután végzett indítsuk el a programot. Válasszuk ki a workspace mappát, ide fogja rakni a projekteket. Első indításnál automatikusan telepíti az ARM toolchain-t, ami feltétlenül szükséges a fordításhoz.
 
 ## STM32CubeMX
+
+Ez egy Eclipse-be épülő plug-in, melynek segítségével könnyedén, egy grafikus felületen keresztül inicializálhatjuk a mikrokontroller perifériáit és állíthatjuk be a lábhozzárendelést.
 
 Letöltési link a [lap alján](http://www.st.com/en/development-tools/stsw-stm32095.html) található.
 
@@ -12,7 +16,7 @@ A korábban telepített Eclipse-ben (System Workbench) Help > Install new softwa
 
 ![Nézetek](http://i.imgur.com/C9DwWRO.png)
 
-Ezután megjelenik a konfiguráló program, innen indulva egy grafikus felületen állíthatjuk be a perifériákat és a lábkiosztást. New project feliratra kattintva az alábbi ablakban állítsuk be a board-unknak megfelelő paramétereket (a Board Selector tab-ot válasszuk):
+Ezután megjelenik a konfiguráló program, innen indulva egy grafikus felületen állíthatjuk be a perifériákat és a lábkiosztást. New project feliratra kattintva az alábbi ablakban állítsuk be a board-unknak megfelelő (STM32F407GTx) paramétereket (a Board Selector tab-ot válasszuk):
 
 ![Board Selector](http://i.imgur.com/uty6w9u.png)
 

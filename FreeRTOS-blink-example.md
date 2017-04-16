@@ -25,7 +25,12 @@ void StartDefaultTask(void const * argument)
   /* USER CODE END 5 */ 
 }
 ```
-A task-oknak mindig végtelen ciklust kell tartalmazniuk, magától az ütemező nem ciklikusan hajtja végre a programot. Itt megírhatjuk a villogtató programot. Most lesz szükségünk a korábban említett HAL könyvtárra. Ennek a megfelelő elemei már include-olva vannak, ha az eddigiek alapján készítettük el a projektet. A GPIO (digitális ki/bement) kezelésére az alábbi függvényeink vannak:
+A task-oknak mindig végtelen ciklust kell tartalmazniuk, magától az ütemező nem ciklikusan hajtja végre a programot. Itt megírhatjuk a villogtató programot.
+
+##LED villogtató task
+
+Itt jegyezném meg, hogy az Eclipse-ben alapból a build gombra kattintva nem menti el a file-t a program, illetve szintén hasznos lehet tudni, hogy a ctrl+space billentyűkombinációval elérjük a kódkiegészítés funkciót.
+Most lesz szükségünk a korábban említett HAL könyvtárra. Ennek a megfelelő elemei már include-olva vannak, ha az eddigiek alapján készítettük el a projektet. A GPIO (digitális ki/bement) kezelésére az alábbi függvényeink vannak:
 ```c
 void HAL_GPIO_WritePin(GPIO_TypeDef* GPIOx, uint16_t GPIO_Pin, GPIO_PinState PinState);
 void HAL_GPIO_TogglePin(GPIO_TypeDef* GPIOx, uint16_t GPIO_Pin);

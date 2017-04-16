@@ -36,6 +36,6 @@ Nekünk most a `HAL_GPIO_TogglePin` függvényre lesz szükségünk. A teljes do
   for(;;)
   {
 	HAL_GPIO_TogglePin(LD2_GPIO_Port, LD2_Pin);
-        osDelay(500);
+        osDelay(500); //500ms-os várakozás
   }
 ```
